@@ -1,0 +1,76 @@
+{
+  "brand": "DRC Technology",
+  "nav": { "shop": "Shop", "track": "Track order", "cart": "Cart", "signIn": "Sign in", "signOut": "Sign out", "register": "Create account", "backOffice": "Back office" },
+  "theme": { "light": "Light", "dark": "Dark", "system": "System" },
+  "home": {
+    "heroTitle": "Find the right device, compare it, get it delivered.",
+    "heroSub": "Phones, laptops and accessories with full specifications and warranty.",
+    "searchPlaceholder": "Search phones, laptops, accessories",
+    "categories": "Shop by category", "featured": "Featured devices", "inStock": "In stock", "outOfStock": "Out of stock"
+  },
+  "product": { "specs": "Specifications", "warranty": "Warranty", "months": "{{n}} months", "addToCart": "Add to cart", "compare": "Compare", "compared": "Added to compare" },
+  "compare": { "title": "Compare devices", "empty": "Pick up to three devices to compare them side by side.", "remove": "Remove" },
+  "cart": {
+    "title": "Your cart", "empty": "Your cart is empty. Browse devices and add what you need.", "subtotal": "Subtotal", "tax": "Tax (10%)", "total": "Total",
+    "checkout": "Continue to checkout", "step1": "Cart", "step2": "Delivery", "step3": "Payment", "placeOrder": "Place order",
+    "name": "Full name", "phone": "Phone number", "address": "Delivery address", "payKhqr": "Bakong KHQR", "payTransfer": "Bank transfer (upload proof)", "payCod": "Cash on delivery",
+    "backendNote": "Checkout is a demo until the Orders and Payments modules are built."
+  },
+  "track": {
+    "title": "Track your order", "placeholder": "Enter tracking code", "find": "Track", "notFound": "No order found for that code. Check the code and try again.",
+    "preparing": "Preparing", "packed": "Packed", "dispatched": "Dispatched", "inTransit": "In transit", "out": "Out for delivery", "delivered": "Delivered"
+  },
+  "auth": {
+    "email": "Email", "password": "Password", "fullName": "Full name", "login": "Sign in", "registerBtn": "Create account",
+    "noAccount": "No account?", "haveAccount": "Already registered?", "invalid": "Email or password is incorrect.",
+    "registered": "Account created. Enter the 6-digit code sent to your email to verify it.", "checkSpam": "Check your Gmail Inbox (and Spam/Junk folder) for the 6-digit verification code. It expires in 15 minutes.",
+    "verifyTitle": "Verify your email", "verifying": "Verifying your email address…",
+    "verifySuccessTitle": "Email verified", "verifySuccess": "Your email has been verified. You can now sign in.",
+    "verifyErrorTitle": "Verification failed", "verifyInvalid": "This verification link is invalid or has expired.",
+    "codeSentNotice": "Account created! We sent a 6-digit verification code to your email.",
+    "codeLabel": "6-digit verification code", "codeFormat": "Enter the 6-digit code from your email.",
+    "codeInvalid": "Invalid or expired verification code.", "verifyBtn": "Verify email",
+    "goVerify": "Enter verification code →",
+    "resendPrompt": "Need a new verification code?", "resendBtn": "Resend 6-digit code",
+    "resendSent": "If the account exists and is not yet verified, a new 6-digit code was sent.",
+    "resendFailed": "Could not resend verification code. Try again.",
+    "passwordMin": "Use at least 10 characters.", "emailInvalid": "Enter a valid email address.", "nameMin": "Enter your name."
+  },
+  "admin": {
+    "dashboard": "Dashboard", "pos": "Point of sale", "roles": "Roles and permissions", "audit": "Audit log", "customers": "Customers", "inventory": "Inventory",
+    "todaySales": "Today's sales", "orders": "Orders", "lowStock": "Low-stock items", "openShifts": "Open shifts",
+    "scan": "Scan barcode or search SKU", "currentSale": "Current sale", "charge": "Take payment", "clear": "Clear sale", "emptySale": "Scan or tap a product to start a sale.",
+    "noAccess": "You do not have permission to open this page.", "loadError": "Could not load data. Check that the API is running.",
+    "role": "Role", "rank": "Rank", "permissions": "Permissions", "time": "Time", "action": "Action", "module": "Module", "record": "Record", "noLogs": "No activity recorded yet.",
+    "demoData": "Sample data. Live figures arrive with the Orders and Reports modules."
+  },
+  "orders": {
+    "title": "Orders & Payments",
+    "summary": "{{total}} orders · {{unpaid}} unpaid · {{paid}} paid",
+    "newOrder": "New order",
+    "create": "Create order",
+    "searchPlaceholder": "Search order ID or customer",
+    "empty": "No orders found.",
+    "orderId": "Order ID",
+    "customer": "Customer",
+    "amount": "Amount",
+    "currency": "Currency",
+    "method": "Payment method",
+    "status": "Status",
+    "paidAt": "Paid at",
+    "notes": "Notes",
+    "action": "Action",
+    "markPaid": "Paid",
+    "processing": "Processing…",
+    "confirmed": "Paid",
+    "paidSuccessToast": "Order {{id}} marked as PAID. Payment notification queued.",
+    "alreadyPaidToast": "Order {{id}} is already paid.",
+    "paidErrorToast": "Could not update payment status.",
+    "createdToast": "Order {{id}} created.",
+    "createError": "Could not create order.",
+    "customerRequired": "Enter the customer name.",
+    "amountInvalid": "Enter a valid amount greater than 0.",
+    "filter": { "all": "All", "unpaid": "Unpaid", "paid": "Paid" }
+  },
+  "common": { "loading": "Loading…", "language": "Language", "retry": "Try again", "menu": "Menu", "close": "Close", "theme": "Theme" }
+}

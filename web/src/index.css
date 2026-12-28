@@ -1,0 +1,125 @@
+@import './shared/ui/animations.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Default fallback tokens (synced with `MASTER_BRAND_COLOR` in src/shared/theme/colors.ts).
+ * To rebrand the entire website in one place, edit `MASTER_BRAND_COLOR` in colors.ts
+ * or click the live Color Studio button in the header!
+ */
+:root {
+  --bg: 245 247 250;
+  --surface: 255 255 255;
+  --surface-2: 235 239 245;
+  --ink: 19 25 37;
+  --muted: 88 99 121;
+  --line: 218 223 231;
+  --brand: 0 87 255;
+  --brand-strong: 0 65 204;
+  --brand-soft: 229 238 255;
+  --brand-glow: 31 138 255;
+  --brand-ink: 255 255 255;
+  --accent: 255 90 31;
+  --accent-soft: 255 235 227;
+  --accent-ink: 10 16 30;
+  --amber: 255 90 31;
+  --ok: 23 151 91;
+  --ok-ink: 255 255 255;
+  --danger: 227 28 48;
+  --info: 16 140 214;
+  --hero-from: 10 24 56;
+  --hero-via: 10 56 102;
+  --hero-to: 90 33 12;
+  --on-hero: 248 250 255;
+  --on-hero-muted: 198 206 220;
+  --media-bg: 255 255 255;
+  --overlay: 6 9 14;
+}
+
+.dark {
+  --bg: 12 15 21;
+  --surface: 20 25 33;
+  --surface-2: 29 36 48;
+  --ink: 237 239 243;
+  --muted: 152 162 180;
+  --line: 43 51 64;
+  --brand: 71 136 255;
+  --brand-strong: 112 162 255;
+  --brand-soft: 24 38 68;
+  --brand-glow: 61 155 255;
+  --brand-ink: 10 16 30;
+  --accent: 255 123 71;
+  --accent-soft: 70 36 27;
+  --accent-ink: 10 16 30;
+  --amber: 255 123 71;
+  --ok: 62 218 145;
+  --ok-ink: 10 16 30;
+  --danger: 243 93 106;
+  --info: 75 182 241;
+  --hero-from: 10 22 46;
+  --hero-via: 12 46 80;
+  --hero-to: 72 26 10;
+  --on-hero: 248 250 255;
+  --on-hero-muted: 198 206 220;
+  --media-bg: 243 245 247;
+  --overlay: 6 9 14;
+}
+
+html { color-scheme: light; scroll-behavior: smooth; }
+html.dark { color-scheme: dark; }
+body {
+  @apply bg-bg text-ink font-sans antialiased overflow-x-clip;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+:lang(km) body, html[lang='km'] body { line-height: 1.7; }
+:focus-visible { outline: 2px solid rgb(var(--brand)); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full px-4 sm:px-6 lg:px-8 xl:px-10 2xl:px-12; }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-all duration-200 disabled:opacity-50 min-h-[40px] active:scale-[0.97];
+  }
+  .btn-primary {
+    @apply btn btn-shimmer bg-brand text-brand-ink hover:bg-brand-strong hover:shadow-glow;
+  }
+  .btn-accent {
+    @apply btn btn-shimmer bg-accent text-accent-ink hover:opacity-95 hover:shadow-accent-glow;
+  }
+  .btn-ghost {
+    @apply btn border border-line bg-surface text-ink hover:border-brand/50 hover:bg-brand-soft/40;
+  }
+  .input {
+    @apply w-full rounded-lg border border-line bg-surface px-3.5 py-2.5 text-sm text-ink placeholder:text-muted min-h-[40px] transition-all focus:border-brand focus:ring-2 focus:ring-brand/20 focus:outline-none;
+  }
+  .card {
+    @apply rounded-xl border border-line bg-surface shadow-card transition-all duration-300;
+  }
+  .badge-brand {
+    @apply inline-flex items-center gap-1 rounded-full bg-brand-soft px-2.5 py-0.5 text-xs font-bold text-brand;
+  }
+  .badge-accent {
+    @apply inline-flex items-center gap-1 rounded-full bg-accent-soft px-2.5 py-0.5 text-xs font-bold text-accent;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  .text-gradient-brand {
+    background-image: linear-gradient(110deg, rgb(var(--brand)) 0%, rgb(var(--brand-glow)) 52%, rgb(var(--accent)) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
