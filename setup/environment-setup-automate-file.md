@@ -12,11 +12,11 @@ mkdir -p ~/.local/bin
 
 ```
 ln -sfn "$HOME/Downloads/drc-pos-crm-front/script/start.sh" \
-  ~/.local/bin/drc-start
+  ~/.local/bin/drc-front
+hash -r
 
 ln -sfn "$HOME/Downloads/drc-pos-crm-front/script/autopush.sh" \
-  ~/.local/bin/drc-push
-
+  ~/.local/bin/drc-frontpush
 hash -r
 
 ```
@@ -26,11 +26,11 @@ hash -r
 For Bash:
 
 ```
-ls -l ~/.local/bin/drc-start
-readlink -f ~/.local/bin/drc-start
+ls -l ~/.local/bin/drc-front
+readlink -f ~/.local/bin/drc-front
 
-ls -l ~/.local/bin/drc-push
-readlink -f ~/.local/bin/drc-push
+ls -l ~/.local/bin/drc-frontpush
+readlink -f ~/.local/bin/drc-frontpush
 ```
 
 ##execute file
@@ -41,8 +41,8 @@ chmod +x /home/fou/Downloads/drc-pos-crm-back/script/autopush.sh
 
 ### **4. Verify**
 ```
-which drc-start
-which drc-push
+which drc-front
+which drc-frontpush
 
 ```
 
@@ -50,5 +50,7 @@ which drc-push
 Now you can execute these commands from any directory:
 ## **Start Frontend**
 ```
-drc-start
+drc-front
+drc-frontpush "chore: add typed and validated environment configuration"
+
 ```

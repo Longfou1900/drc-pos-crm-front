@@ -1,0 +1,249 @@
+.
+├── .git
+│   ├── branches
+│   ├── COMMIT_EDITMSG
+│   ├── config
+│   ├── description
+│   ├── FETCH_HEAD
+│   ├── HEAD
+│   ├── hooks
+│   │   ├── applypatch-msg.sample
+│   │   ├── commit-msg.sample
+│   │   ├── fsmonitor-watchman.sample
+│   │   ├── post-update.sample
+│   │   ├── pre-applypatch.sample
+│   │   ├── pre-commit.sample
+│   │   ├── pre-merge-commit.sample
+│   │   ├── prepare-commit-msg.sample
+│   │   ├── pre-push.sample
+│   │   ├── pre-rebase.sample
+│   │   ├── pre-receive.sample
+│   │   ├── push-to-checkout.sample
+│   │   ├── sendemail-validate.sample
+│   │   └── update.sample
+│   ├── index
+│   ├── info
+│   │   └── exclude
+│   ├── logs
+│   │   ├── HEAD
+│   │   └── refs
+│   │       ├── heads
+│   │       │   └── master
+│   │       └── remotes
+│   │           └── origin
+│   │               └── master
+│   ├── objects
+│   │   ├── 01
+│   │   │   └── 111bbbef626f4ebe47405ae4caa85afc88bee1
+│   │   ├── 02
+│   │   │   └── 23593dbfdcae20d1ea037afea55bca2426935e
+│   │   ├── 07
+│   │   │   ├── 495f3f8bda10e3baee92e05dd2222130e0fe8e
+│   │   │   └── b2a6439387596185fe8e0ca7d783935e5eefec
+│   │   ├── 08
+│   │   │   └── 84a742ea3acc23c5f7e1abff09ca7abcfcc233
+│   │   ├── 0c
+│   │   │   └── 9925a22c242af7b99a34251a3c83ced81a0990
+│   │   ├── 10
+│   │   │   └── 4d6804a8a662ff614ff7e588664a468967ef19
+│   │   ├── 14
+│   │   │   └── 3c6c3d7a5c9fddc0fdeb8cea8e6a3e848611c3
+│   │   ├── 16
+│   │   │   └── db934e4c063e49dffb817c3c776bbafa459b7d
+│   │   ├── 1b
+│   │   │   └── f4c7a3443e03489a9bbe5f1d94cf4814046680
+│   │   ├── 1c
+│   │   │   └── 7829486e64d7d8cc80fdb703216044bc6a7e01
+│   │   ├── 1d
+│   │   │   └── 80abe17a98ea9fe46c14f305f7c347c93ec05d
+│   │   ├── 29
+│   │   │   └── 7f010b03628d8e93a5a028cff3d4ad3dddf0a7
+│   │   ├── 2b
+│   │   │   └── a4fb18b39a46bcef595b5575fa3e3f98797249
+│   │   ├── 33
+│   │   │   └── f707c64fadaf6393bf0cc954f6112b3d59c891
+│   │   ├── 36
+│   │   │   └── ae58bf7e69e4c9849ce248135a5ff3b204bd71
+│   │   ├── 37
+│   │   │   └── 11ba54fb9b7b3e360e6438e61e6caf40d20a07
+│   │   ├── 38
+│   │   │   └── 8a0c3b264c9ace6402c10e73558a718e7ba925
+│   │   ├── 42
+│   │   │   └── d911cee7e975834b925bdfc3a72eb8c28f7f40
+│   │   ├── 48
+│   │   │   ├── 730d4e2f31bf727dcbf6c2edd5aa1a638f83b0
+│   │   │   └── e5690c43c7f946c82a5c6390da6eb17b01937c
+│   │   ├── 56
+│   │   │   └── 6b851dacc750c1431957477f664885ea44da03
+│   │   ├── 57
+│   │   │   └── 77fac725552595dfe0072ac1a9c651aec2c704
+│   │   ├── 65
+│   │   │   └── 021ff6088019e9825f64b0f7a28e466f9ffb63
+│   │   ├── 6c
+│   │   │   └── 742654786c5ba0676f605f5fc74f91191d8731
+│   │   ├── 6e
+│   │   │   └── 2a29540ab61fea559bc3dc0ce3c3eb387efc48
+│   │   ├── 74
+│   │   │   └── a3c298b018e8b66655d9fbc6f3bd8ba8d1631d
+│   │   ├── 77
+│   │   │   └── b096cb9cd9cd7c15aeb17fb81407f53f33fed8
+│   │   ├── 7c
+│   │   │   └── 51ee550ab70eabb41f8921edb2b29598d320ee
+│   │   ├── 7d
+│   │   │   └── d34d9a9b45b79080223fc079e50f2eaee4856b
+│   │   ├── 7e
+│   │   │   └── 7a71549b454c49f2291a07d5b3bcc8ff65a8a3
+│   │   ├── 83
+│   │   │   └── 3d6f134e4b15114b8370d74ae94d549f536d9e
+│   │   ├── 8e
+│   │   │   └── 9d7ca998f3842175e6e7530c3a5bee3c6aa614
+│   │   ├── 92
+│   │   │   └── 7d19dc378184ba5bdbca32971ecce5c504e561
+│   │   ├── 93
+│   │   │   └── 4720e1008799bd1a7d2fbc899ed229b0cd300b
+│   │   ├── 95
+│   │   │   └── 6e64fd7897a673353100d81f6a72945b4c5d18
+│   │   ├── 99
+│   │   │   └── 417eb5a5d1ed54b838b9a5260bf0e9d6c6e07a
+│   │   ├── 9b
+│   │   │   ├── 3298b954f26de47bb97031d9539d427947696a
+│   │   │   └── 3556a25840d4b8d730053f83ae43cd0dfaf506
+│   │   ├── a1
+│   │   │   ├── 6cc52517412066434dd291bc51c12377c523e9
+│   │   │   └── fdda7e58bc9c6acb419c502062faa824ab9e78
+│   │   ├── a2
+│   │   │   └── 92a314bc6ce3bb7793d07a959bc4131dabfe2d
+│   │   ├── a4
+│   │   │   ├── 00c28de1eef9a696816862fa78af127a57635d
+│   │   │   └── 8b895417670771a4a6448048d75b09b724c7d8
+│   │   ├── ab
+│   │   │   └── cfa607d9e089fc8f128e51846b3c47f3e54567
+│   │   ├── af
+│   │   │   └── 7de5d87a6423fe9b02fe8be2a54376580ce435
+│   │   ├── b0
+│   │   │   └── 4c64844f27839282057968153b915e31bf4cdf
+│   │   ├── b5
+│   │   │   └── e463429b35c7ecad0e0c783a55f35da44747a5
+│   │   ├── b9
+│   │   │   └── 19025bcb8cc2e9773f3af60afe5d862898cc68
+│   │   ├── bb
+│   │   │   └── 17732ec63c392a15380dd2da99e4cdd6d39e59
+│   │   ├── bd
+│   │   │   └── 80a679826943a034df0c21c0f7d7ce5ebf7d91
+│   │   ├── c1
+│   │   │   ├── 1d0a87970219033b101aac79174b3ce0624941
+│   │   │   ├── 8ebd5c729cb0b65fee9b16ca7fa0ebc7b87062
+│   │   │   └── a87764068aa1ec9831fa6af9a2bf2464a0d408
+│   │   ├── c2
+│   │   │   └── ac98d8bb9cdf1d61e52e768b2f04818d13516e
+│   │   ├── c5
+│   │   │   └── 2a4772cdb6e68ef6ff50593b0d9a6d56743a07
+│   │   ├── c6
+│   │   │   └── 0d5a6afab80acdb12c8ad4d9750d3f133bec37
+│   │   ├── d1
+│   │   │   └── 0cea5c27c6f7a95ba01c750571005a24ebf8f0
+│   │   ├── d2
+│   │   │   └── 42f52fe4b5db3b6bbac0721fee915ec2d33364
+│   │   ├── d3
+│   │   │   ├── 09af5b13efb83926cf0d0f0f25ab42af61c87a
+│   │   │   └── cfdfb5c62fb675b42467847b7929ecc1d71d9d
+│   │   ├── d8
+│   │   │   └── 8c3b6c70ff453825d2ee6fee10170211e7d1a2
+│   │   ├── d9
+│   │   │   └── d4e43eaf9ca11227d053fb9964594a0b452a27
+│   │   ├── e0
+│   │   │   └── b16f9cf543269db25fc20eb9ce23aacc87fe14
+│   │   ├── e1
+│   │   │   └── be232fc975451435388fa8f057e7b7ecd45b90
+│   │   ├── e3
+│   │   │   └── 3a36f39fb723789723944569228d53fc001539
+│   │   ├── eb
+│   │   │   └── d26b6f91c1f36a1840679f92eda050497670ec
+│   │   ├── f7
+│   │   │   └── f68e7ab551cfc1aff69c9ff4289fdaf6cf6ad7
+│   │   ├── fb
+│   │   │   ├── b9876e7fff4ff31d3579ee8fc6e29c4f09d353
+│   │   │   └── facc488ff10bfc6c221ab296d5f806a87b97dc
+│   │   ├── info
+│   │   └── pack
+│   └── refs
+│       ├── heads
+│       │   └── master
+│       ├── remotes
+│       │   └── origin
+│       │       └── master
+│       └── tags
+├── .gitignore
+├── project-structure.txt
+├── script
+│   ├── autopush.sh
+│   └── start.sh
+├── setup
+│   ├── environment-setup-automate-file.md
+│   ├──  project-startup-guide.md
+│   └── script-execution.md
+└── web
+    ├── .env
+    ├── index.html
+    ├── package.json
+    ├── package-lock.json
+    ├── postcss.config.js
+    ├── public
+    │   ├── fonts
+    │   └── images
+    │       ├── logo
+    │       └── products
+    │           ├── nova_x5.png
+    │           └── placeholder.png
+    ├── src
+    │   ├── app
+    │   │   └── router.tsx
+    │   ├── features
+    │   │   ├── admin
+    │   │   │   ├── AdminLayout.tsx
+    │   │   │   ├── AuditPage.tsx
+    │   │   │   ├── DashboardPage.tsx
+    │   │   │   ├── OrdersPage.tsx
+    │   │   │   ├── PosPage.tsx
+    │   │   │   └── RolesPage.tsx
+    │   │   ├── auth
+    │   │   │   ├── AuthPages.tsx
+    │   │   │   └── auth-store.ts
+    │   │   └── store
+    │   │       ├── CartPage.tsx
+    │   │       ├── cart-store.ts
+    │   │       ├── ComparePage.tsx
+    │   │       ├── HomePage.tsx
+    │   │       ├── ProductCard.tsx
+    │   │       ├── ProductPage.tsx
+    │   │       ├── ShopPage.tsx
+    │   │       ├── StoreLayout.tsx
+    │   │       ├── TechShowcase.tsx
+    │   │       └── TrackPage.tsx
+    │   ├── index.css
+    │   ├── main.tsx
+    │   ├── shared
+    │   │   ├── api
+    │   │   │   └── client.ts
+    │   │   ├── i18n
+    │   │   │   ├── en.json
+    │   │   │   ├── index.ts
+    │   │   │   └── km.json
+    │   │   ├── mock
+    │   │   │   └── products.ts
+    │   │   ├── theme
+    │   │   │   ├── colors.ts
+    │   │   │   ├── ThemeStudio.tsx
+    │   │   │   └── theme.ts
+    │   │   └── ui
+    │   │       ├── animations.css
+    │   │       ├── cart-fly.ts
+    │   │       ├── controls.tsx
+    │   │       └── Reveal.tsx
+    │   └── vite-env.d.ts
+    ├── tailwind.config.js
+    ├── tsconfig.app.json
+    ├── tsconfig.json
+    └── vite.config.ts
+
+99 directories, 148 files
