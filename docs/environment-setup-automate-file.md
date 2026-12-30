@@ -11,11 +11,11 @@ mkdir -p ~/.local/bin
 ### **2. Create symbolic links**
 
 ```
-ln -sfn "$HOME/Downloads/drc-pos-crm-front/script/start.sh" \
+ln -sfn "$HOME/Downloads/drc-pos-crm-front/scripts/start.sh" \
   ~/.local/bin/drc-front
 hash -r
 
-ln -sfn "$HOME/Downloads/drc-pos-crm-front/script/autopush.sh" \
+ln -sfn "$HOME/Downloads/drc-pos-crm-front/scripts/autopush.sh" \
   ~/.local/bin/drc-frontpush
 hash -r
 
@@ -35,8 +35,8 @@ readlink -f ~/.local/bin/drc-frontpush
 
 ##execute file
 ```
-chmod +x /home/fou/Downloads/drc-pos-crm-back/script/start.sh
-chmod +x /home/fou/Downloads/drc-pos-crm-back/script/autopush.sh
+chmod +x /home/fou/Downloads/drc-pos-crm-back/scripts/start.sh
+chmod +x /home/fou/Downloads/drc-pos-crm-back/scripts/autopush.sh
 ```
 
 ### **4. Verify**
