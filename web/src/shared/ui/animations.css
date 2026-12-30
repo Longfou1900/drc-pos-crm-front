@@ -175,7 +175,7 @@
 .animate-slide-in-right { animation: drc-slide-in-right 0.32s cubic-bezier(0.22, 1, 0.36, 1) both; }
 
 /* Shimmer button highlight */
-.btn-shimmer {
+/* .btn-shimmer {
   position: relative;
   overflow: hidden;
 }
@@ -190,6 +190,28 @@
 }
 .btn-shimmer:hover::after {
   animation: drc-shimmer 0.85s ease-out;
+} */
+/* Shimmer button highlight */
+@utility btn-shimmer {
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: 45%;
+    background: linear-gradient(90deg,
+        transparent,
+        rgb(255 255 255 / 0.32),
+        transparent);
+    transform: translate3d(-150%, 0, 0) skewX(-20deg);
+    pointer-events: none;
+  }
+
+  &:hover::after {
+    animation: drc-shimmer 0.85s ease-out;
+  }
 }
 
 /* Hover jump for interactive icons/cards */

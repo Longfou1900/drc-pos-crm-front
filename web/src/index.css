@@ -1,8 +1,11 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
 @import './shared/ui/animations.css';
 
-@tailwind base;
+/* @tailwind base;
 @tailwind components;
-@tailwind utilities;
+@tailwind utilities; */
 
 /*
  * Default fallback tokens (synced with `MASTER_BRAND_COLOR` in src/shared/theme/colors.ts).
@@ -85,9 +88,46 @@ body {
   }
 }
 
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 200ms;
+  min-height: 40px;
+
+  &:disabled {
+    opacity: 0.5;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+@utility btn-primary {
+  @apply btn btn-shimmer bg-brand text-brand-ink hover:bg-brand-strong hover:shadow-glow;
+}
+
+@utility btn-accent {
+  @apply btn btn-shimmer bg-accent text-accent-ink hover:opacity-95 hover:shadow-accent-glow;
+}
+
+@utility btn-ghost {
+  @apply btn border border-line bg-surface text-ink hover:border-brand/50 hover:bg-brand-soft/40;
+}
+
+@utility btn-disabled {
+  opacity: 0.5;
+}
+
 @layer components {
   .container-page { @apply mx-auto w-full px-4 sm:px-6 lg:px-8 xl:px-10 2xl:px-12; }
-  .btn {
+  /* .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-all duration-200 disabled:opacity-50 min-h-[40px] active:scale-[0.97];
   }
   .btn-primary {
@@ -99,6 +139,9 @@ body {
   .btn-ghost {
     @apply btn border border-line bg-surface text-ink hover:border-brand/50 hover:bg-brand-soft/40;
   }
+  .btn-disabled {
+    opacity: 0.5;
+  } */
   .input {
     @apply w-full rounded-lg border border-line bg-surface px-3.5 py-2.5 text-sm text-ink placeholder:text-muted min-h-[40px] transition-all focus:border-brand focus:ring-2 focus:ring-brand/20 focus:outline-none;
   }

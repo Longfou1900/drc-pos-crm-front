@@ -15,6 +15,7 @@ import { ProductPage } from '../features/store/ProductPage';
 import { ShopPage } from '../features/store/ShopPage';
 import { StoreLayout } from '../features/store/StoreLayout';
 import { TrackPage } from '../features/store/TrackPage';
+import { ReactNode } from 'react';
 
 function RequireStaff() {
   const user = useAuth(s => s.user);
@@ -24,7 +25,8 @@ function RequireStaff() {
   return <Outlet />;
 }
 
-function RequirePermission({ perm, children }: { perm: string; children: JSX.Element }) {
+// function RequirePermission({ perm, children }: { perm: string; children: JSX.Element }) {
+function RequirePermission({ perm, children, }: { perm: string; children: ReactNode;}) {
   const can = useAuth(s => s.can);
   const { t } = useTranslation();
   return can(perm) ? children : <p role="alert" className="p-6 text-sm text-danger">{t('admin.noAccess')}</p>;
